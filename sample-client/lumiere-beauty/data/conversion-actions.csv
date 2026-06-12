@@ -1,0 +1,8 @@
+Conversion action,Category,Source,Status,Counting,30-day conversions,30-day value,View-through conversions,Include in conversions
+Purchase,Purchase,Website,Enabled,One,1590,$149440,0,Yes
+Begin checkout,Begin checkout,Website,Enabled,One,3840,$0,0,No
+Add to cart,Add to cart,Website,Enabled,One,6280,$0,0,No
+Page view,Page view,Website,Enabled,Every,48420,$0,0,No
+Phone call leads,Lead,Phone,Enabled,One,12,$0,0,No
+Lumiere App Install,Other,App,Paused,One,0,$0,0,No
+Old purchase tag (legacy),Purchase,Website,Enabled,One,1612,$152040,0,Yes

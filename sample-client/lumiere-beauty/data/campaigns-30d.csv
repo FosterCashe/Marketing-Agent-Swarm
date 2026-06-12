@@ -1,0 +1,8 @@
+Campaign,Campaign type,Status,Budget (daily),Impressions,Clicks,CTR,Avg CPC,Cost,Conversions,Conv. rate,Cost/conv.,Conv. value,ROAS
+Lumiere | Brand Search,Search,Enabled,$180,48420,3842,7.94%,$1.12,$4302,312,8.12%,$13.79,$29640,6.89
+Lumiere | Non-Brand Search | Skincare,Search,Enabled,$320,124800,4216,3.38%,$3.84,$16189,198,4.70%,$81.76,$18612,1.15
+Lumiere | Non-Brand Search | Anti-Aging,Search,Enabled,$180,89400,2108,2.36%,$4.21,$8874,94,4.46%,$94.40,$8836,1.00
+Lumiere | Shopping | All Products,Shopping,Enabled,$280,312000,8924,2.86%,$1.84,$16420,412,4.62%,$39.85,$42848,2.61
+Lumiere | PMax | All Products,Performance Max,Enabled,$450,892000,12840,1.44%,$2.18,$27991,508,3.96%,$55.10,$52832,1.89
+Lumiere | DSA | Blog,Search,Enabled,$80,28400,892,3.14%,$1.42,$1267,28,3.14%,$45.25,$2156,1.70
+Lumiere | Brand | Competitor Terms,Search,Enabled,$60,18200,642,3.53%,$2.84,$1823,38,5.92%,$47.97,$3572,1.96

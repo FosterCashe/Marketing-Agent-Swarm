@@ -1,0 +1,15 @@
+Audience name,Audience ID,Type,Size (people),Availability,Last updated,Description
+Website Visitors - 90 days,24001001,Custom Audience - Website,8400,Ready,Oct 25 2024,All website visitors last 90 days
+Website Visitors - 30 days,24001002,Custom Audience - Website,3200,Ready,Oct 25 2024,All website visitors last 30 days
+Add to Cart - 30 days,24001003,Custom Audience - Website,1840,Ready,Oct 25 2024,Added to cart last 30 days
+Initiate Checkout - 14 days,24001004,Custom Audience - Website,842,Ready,Oct 25 2024,Initiated checkout last 14 days
+Past Purchasers - 180 days,24001005,Custom Audience - Website,4200,Ready,Oct 25 2024,Purchased last 180 days
+Past Purchasers - Customer List,24001006,Custom Audience - Customer List,3800,Ready,Sep 12 2024,Email list upload — last refreshed Sep 12
+High LTV Purchasers,24001007,Custom Audience - Customer List,820,Ready,Sep 12 2024,Top 20% customers by spend
+LAL 1% - Past Purchasers,24001008,Lookalike Audience,2200000,Ready,Oct 1 2024,1% LAL based on Past Purchasers 180d
+LAL 2% - Past Purchasers,24001009,Lookalike Audience,4400000,Ready,Oct 1 2024,2% LAL based on Past Purchasers 180d
+LAL 1% - High LTV,24001010,Lookalike Audience,2200000,Ready,Oct 1 2024,1% LAL based on High LTV list
+Skincare Enthusiasts - Interest,24001011,Saved Audience - Interest,1840000,Ready,N/A,Skincare + beauty interests 25-54 women
+Clean Beauty Interests,24001012,Saved Audience - Interest,920000,Ready,N/A,Clean beauty + natural skincare interests
+Video Viewers 50% - 30 days,24001013,Custom Audience - Video,2840,Ready,Oct 25 2024,Watched 50%+ of any video ad last 30 days
+IG + FB Engagers - 60 days,24001014,Custom Audience - Engagement,6200,Ready,Oct 25 2024,Engaged with IG or FB page last 60 days

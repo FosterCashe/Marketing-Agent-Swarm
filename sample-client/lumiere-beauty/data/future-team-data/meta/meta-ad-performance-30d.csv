@@ -1,0 +1,13 @@
+Ad name,Ad ID,Ad set name,Campaign name,Status,Impressions,Reach,Frequency (14d),Link clicks,CTR (link),CPC (link),Amount spent,Purchases,Purchase ROAS,Purchase value,CPM,Video plays (3s),Hook rate
+Glow Story - UGC Video,23912001,Broad - 25-44 Women,Lumiere | TOF | Prospecting | Broad,ACTIVE,284000,148200,1.92,4820,1.70%,$1.98,$9537,82,3.84,$36621,$33.58,148420,52.3%
+Before After - Static,23912002,Broad - 25-44 Women,Lumiere | TOF | Prospecting | Broad,ACTIVE,248000,142800,1.74,4284,1.73%,$2.04,$8739,68,3.28,$28658,$35.24,N/A,N/A
+Ingredient Story - Carousel,23912003,Broad - 25-44 Women,Lumiere | TOF | Prospecting | Broad,ACTIVE,182000,124000,1.47,2428,1.33%,$2.48,$6024,24,1.64,$9888,$33.10,N/A,N/A
+Founder Story - Video (FATIGUED),23912004,Broad - 35-54 Women,Lumiere | TOF | Prospecting | Broad,ACTIVE,128000,42800,4.84,1084,0.85%,$3.84,$4164,10,1.14,$4704,$32.53,62400,48.8%
+Skincare Routine - Video (FATIGUED),23912005,Broad - 35-54 Women,Lumiere | TOF | Prospecting | Broad,ACTIVE,98000,38400,4.12,912,0.93%,$3.42,$3120,0,0,$0,$31.84,48200,49.2%
+LAL - Glow Story UGC,23912006,LAL 1% Purchasers,Lumiere | TOF | Prospecting | LAL Purchasers,ACTIVE,148000,98400,1.50,3284,2.22%,$1.84,$6043,58,3.82,$23098,$40.83,74200,52.1%
+LAL - Before After Static,23912007,LAL 1% Purchasers,Lumiere | TOF | Prospecting | LAL Purchasers,ACTIVE,136000,88400,1.54,2556,1.88%,$2.12,$5417,40,3.98,$21560,$39.83,N/A,N/A
+Retargeting - Serum Focus,23912008,Website Visitors 90d,Lumiere | MOF | Retargeting | Website Visitors,ACTIVE,24000,4800,5.00,1124,4.68%,$3.12,$3507,38,2.96,$10375,$146.13,N/A,N/A
+Retargeting - Hydration Focus,23912009,Website Visitors 90d,Lumiere | MOF | Retargeting | Website Visitors,ACTIVE,18000,3800,4.74,716,3.98%,$3.38,$2419,24,2.25,$5444,$134.39,N/A,N/A
+ATC Retargeting - Bundle Offer,23912010,ATC + IC 30d,Lumiere | BOF | Retargeting | ATC+IC,ACTIVE,12000,1900,6.32,742,6.18%,$3.72,$2760,32,2.42,$6681,$230.00,N/A,N/A
+IC Retargeting - Free Shipping,23912011,ATC + IC 30d,Lumiere | BOF | Retargeting | ATC+IC,ACTIVE,6000,1200,5.00,382,6.37%,$4.08,$1558,16,1.96,$3053,$259.67,N/A,N/A
+Past Purchaser - New Launch,23912012,Past Purchasers 180d,Lumiere | Retention | Past Purchasers,ACTIVE,12000,4200,2.86,524,4.37%,$2.84,$1488,14,2.52,$3745,$124.00,N/A,N/A

@@ -1,0 +1,12 @@
+Campaign,Ad group,Ad name,Ad type,Status,Ad strength,Impressions,Clicks,CTR,Avg CPC,Cost,Conversions,Conv. rate,Cost/conv.
+Lumiere | Brand Search,Brand Core,Brand RSA 1,Responsive search ad,Enabled,Excellent,28420,2284,8.04%,$1.08,$2467,198,$13.07,192
+Lumiere | Brand Search,Brand Core,Brand RSA 2 (old),Responsive search ad,Enabled,Poor,12400,842,6.79%,$1.18,$994,48,$63.58,61
+Lumiere | Non-Brand Search | Skincare,Brightening,Brightening RSA 1,Responsive search ad,Enabled,Good,24800,842,3.40%,$3.84,$3233,64,$50.52,64
+Lumiere | Non-Brand Search | Skincare,Brightening,Brightening RSA 2,Responsive search ad,Enabled,Average,18400,624,3.39%,$3.82,$2383,42,$56.74,42
+Lumiere | Non-Brand Search | Skincare,Serums,Serums RSA 1,Responsive search ad,Enabled,Good,28400,1024,3.61%,$3.86,$3953,62,$63.76,58
+Lumiere | Non-Brand Search | Skincare,Serums,Serums RSA 2,Responsive search ad,Enabled,Limited,14200,412,2.90%,$3.84,$1582,18,$87.89,18
+Lumiere | Non-Brand Search | Skincare,General,General RSA 1,Responsive search ad,Enabled,Average,42800,1242,2.90%,$3.84,$4769,28,$170.32,28
+Lumiere | Non-Brand Search | Anti-Aging,Anti-Aging,Anti-Aging RSA 1,Responsive search ad,Enabled,Good,32800,1124,3.43%,$4.24,$4766,62,$76.87,62
+Lumiere | Non-Brand Search | Anti-Aging,Anti-Aging,Anti-Aging RSA 2,Responsive search ad,Enabled,Average,22800,842,3.69%,$4.18,$3520,22,$160.00,22
+Lumiere | Non-Brand Search | Anti-Aging,Retinol,Retinol RSA 1,Responsive search ad,Enabled,Average,22800,842,3.69%,$4.21,$3545,12,$295.42,12
+Lumiere | Shopping | All Products,Smart Shopping,Shopping Ad,Shopping ad,Enabled,N/A,312000,8924,2.86%,$1.84,$16420,412,$39.85,412

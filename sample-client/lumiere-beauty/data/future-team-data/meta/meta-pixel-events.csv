@@ -1,0 +1,8 @@
+Event name,Status,Event source,Count (last 7 days),Count (last 28 days),Event Match Quality,Deduplication,CAPI active,Last received
+Purchase,Active,Website + CAPI,148,624,6.2,Partial — event_id mismatch on 28% of events,Yes,$2024-10-28T14:22:00Z
+InitiateCheckout,Active,Website only,842,3240,5.8,No — CAPI not configured for this event,No,2024-10-28T14:18:00Z
+AddToCart,Active,Website only,2840,10820,5.8,No — CAPI not configured for this event,No,2024-10-28T14:17:00Z
+ViewContent,Active,Website only,12400,48200,5.1,No — CAPI not configured for this event,No,2024-10-28T14:16:00Z
+PageView,Active,Website only,28400,112000,N/A,No,No,2024-10-28T14:16:00Z
+Search,Active,Website only,4200,16800,N/A,No,No,2024-10-28T14:15:00Z
+Lead,Inactive,Website only,0,0,N/A,N/A,N/A,Never

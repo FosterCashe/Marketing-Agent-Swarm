@@ -1,0 +1,16 @@
+Event name,Event count,Total users,Conversions,Sessions with event
+page_view,284200,42800,0,48420
+session_start,48420,42800,0,48420
+view_item,62840,38420,0,32840
+view_item_list,84200,38420,0,38420
+add_to_cart,7842,6284,0,7842
+view_cart,6284,5842,0,6284
+begin_checkout,4820,4420,0,4820
+add_shipping_info,3842,3542,0,3842
+add_payment_info,2640,2440,0,2640
+purchase,2124,2082,2124,2124
+search,8420,5842,0,4820
+login,1840,1684,0,1840
+sign_up,284,264,0,284
+user_engagement,184200,42800,0,48420
+scroll,142800,38420,0,42800

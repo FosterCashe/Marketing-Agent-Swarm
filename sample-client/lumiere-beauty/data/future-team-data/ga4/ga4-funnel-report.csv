@@ -1,0 +1,11 @@
+Step,Step name,All users - sessions entering,All users - sessions completing,All users - drop-off,All users - drop-off rate,Mobile - sessions entering,Mobile - sessions completing,Mobile - drop-off rate,Desktop - sessions entering,Desktop - sessions completing,Desktop - drop-off rate
+1,Landing / Entry,48420,48420,0,0.0%,31420,31420,0.0%,17000,17000,0.0%
+2,Collection or PDP view,48420,38420,10000,20.7%,31420,23840,24.1%,17000,14580,14.2%
+3,Product Detail Page,38420,32840,5580,14.5%,23840,19420,18.5%,14580,13420,8.0%
+4,Add to Cart,32840,7842,24998,76.1%,19420,3840,80.2%,13420,4002,70.2%
+5,Cart page view,7842,6284,1558,19.9%,3840,2840,26.0%,4002,3444,13.9%
+6,Begin Checkout,6284,4820,1464,23.3%,2840,1942,31.6%,3444,2878,16.5%
+7,Checkout - Contact info,4820,4124,696,14.4%,1942,1584,18.4%,2878,2540,11.7%
+8,Checkout - Shipping,4124,3842,282,6.8%,1584,1448,8.6%,2540,2394,5.7%
+9,Checkout - Payment,3842,2124,1718,44.7%,1448,628,56.6%,2394,1496,37.5%
+10,Purchase,2124,2124,0,0.0%,628,628,0.0%,1496,1496,0.0%

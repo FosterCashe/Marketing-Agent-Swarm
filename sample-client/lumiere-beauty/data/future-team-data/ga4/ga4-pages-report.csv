@@ -1,0 +1,16 @@
+Page path,Page title,Pageviews,Sessions,Unique pageviews,Entrances,Bounce rate,Avg engagement time (s),Exits,Exit rate
+/,Home,48420,42800,38400,28400,42.1%,68,18420,43.0%
+/collections/all,Shop All,18420,16800,14200,2840,38.4%,82,6420,38.2%
+/collections/serums,Serums Collection,24800,22400,18400,8420,35.2%,94,8420,37.6%
+/collections/moisturizers,Moisturizers Collection,12400,11200,9800,2840,39.8%,78,4420,39.5%
+/products/lumiere-brightening-serum,Brightening Serum PDP,42800,38400,32400,12840,28.4%,124,14420,37.6%
+/products/lumiere-hydration-cream,Hydration Cream PDP,18420,16800,14200,4820,31.2%,108,6420,38.2%
+/products/lumiere-eye-restore-complex,Eye Restore Complex PDP,8420,7800,6400,2840,48.2%,54,3842,49.3%
+/products/complete-glow-set,Complete Glow Set PDP,12840,11400,9800,3842,32.8%,118,4420,38.8%
+/cart,Cart,14420,13200,12400,284,18.4%,142,5842,44.2%
+/pages/about,About Us,4820,4400,3840,1240,52.4%,84,2420,54.9%
+/pages/ingredients,Our Ingredients,3840,3400,2840,842,44.2%,112,1840,54.1%
+/blogs/skincare-tips,Skincare Tips Blog,8420,7800,6400,4820,68.4%,42,5842,74.8%
+/blogs/skincare-tips/vitamin-c-guide,Vitamin C Guide,4820,4400,3840,3242,72.4%,38,3640,82.7%
+/account/login,Account Login,2840,2600,2200,284,24.2%,48,842,32.4%
+/search,Search Results,1840,1680,1420,284,48.4%,52,842,50.1%
